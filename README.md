@@ -10,9 +10,8 @@ The system uses a trained Machine Learning model to analyze symptoms and provide
 
 Deployed using Streamlit Cloud:
 
-(Add your Streamlit URL here)
 
-Example:
+https://diseasepredictionsystem-8egn9lmj4hqr7cdng2uylz.streamlit.app/
 
 
 
